@@ -1,0 +1,123 @@
+{
+  "visitantes": [
+    {
+      "id": 1,
+      "nombre": "Ana Perez Garcia",
+      "correo": "ana.perez@example.com",
+      "telefono": "3001234567",
+      "municipio": "Vereda El Jardin",
+      "interes": "Productos agricolas",
+      "comentario": "Desea recibir informacion de la feria y los productos locales.",
+      "consentimiento": true,
+      "fechaRegistro": "2026-05-28T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos Gomez Ruiz",
+      "correo": "carlos.gomez@example.com",
+      "telefono": "3119876543",
+      "municipio": "San Pedro",
+      "interes": "Talleres",
+      "comentario": "Interesado en talleres de emprendimiento rural y tecnologia.",
+      "consentimiento": true,
+      "fechaRegistro": "2026-05-28T10:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "nombre": "Mariana Torres Lopez",
+      "correo": "mariana.torres@example.com",
+      "telefono": "3204567891",
+      "municipio": "Vereda La Esperanza",
+      "interes": "Emprendimiento",
+      "comentario": "Quiere conocer estrategias para publicar productos de la comunidad.",
+      "consentimiento": true,
+      "fechaRegistro": "2026-05-28T11:30:00.000Z"
+    }
+  ],
+  "bitacora": [
+    {
+      "id": 1,
+      "fecha": "2026-05-28",
+      "tipo": "Formulario",
+      "esperado": "El formulario debe rechazar campos vacios, correos invalidos, telefonos incorrectos y comentarios demasiado cortos.",
+      "obtenido": "El sistema muestra mensajes claros y no permite guardar datos incompletos.",
+      "error": "La version inicial tenia validaciones basicas y no controlaba todos los casos requeridos.",
+      "correccion": "Se reforzo validaciones.js y visitantes.js con nombre completo, correo, telefono colombiano, municipio, comentario minimo y consentimiento.",
+      "estado": "corregido",
+      "prioridad": "alta",
+      "evidencia": "evidencias/pruebas/formulario-validaciones.png"
+    },
+    {
+      "id": 2,
+      "fecha": "2026-05-28",
+      "tipo": "Base de datos",
+      "esperado": "El registro debe guardarse, editarse y eliminarse desde JSON Server sin duplicar correos ni telefonos.",
+      "obtenido": "Los registros se consultan desde /visitantes y se actualizan correctamente despues de cada accion.",
+      "error": "La version inicial solo permitia guardar y recargar, pero no editar, eliminar ni prevenir duplicados.",
+      "correccion": "Se agregaron putData, deleteData, control de duplicados, modo edicion y acciones en la tabla.",
+      "estado": "corregido",
+      "prioridad": "alta",
+      "evidencia": "evidencias/json-server/api-visitantes.png"
+    },
+    {
+      "id": 3,
+      "fecha": "2026-05-28",
+      "tipo": "Responsive",
+      "esperado": "El sitio debe verse bien en computador y en celular sin romper formularios, tabla ni botones.",
+      "obtenido": "La interfaz se adapta a pantalla movil y mantiene jerarquia visual clara.",
+      "error": "El diseno inicial era funcional, pero podia mejorar en jerarquia visual, espaciado y tabla responsive.",
+      "correccion": "Se rediseño styles.css con hero profesional, tarjetas, barra de herramientas, tabla responsive y estados visuales.",
+      "estado": "corregido",
+      "prioridad": "media",
+      "evidencia": "evidencias/responsive/vista-movil.png"
+    },
+    {
+      "id": 4,
+      "fecha": "2026-05-28",
+      "tipo": "Consola",
+      "esperado": "La consola del navegador no debe mostrar errores criticos al cargar el sitio y usar los modulos.",
+      "obtenido": "La captura tecnica confirma carga sin errores criticos durante la prueba automatizada.",
+      "error": "Se debia comprobar que los cambios no rompieran importaciones, endpoints ni funciones de JavaScript.",
+      "correccion": "Se ejecuto npm run check, npm run build y una prueba con navegador headless para capturar errores.",
+      "estado": "corregido",
+      "prioridad": "alta",
+      "evidencia": "evidencias/consola/consola-sin-errores.png"
+    },
+    {
+      "id": 5,
+      "fecha": "2026-05-28",
+      "tipo": "Documentacion",
+      "esperado": "README, bitacora, checklist, informe, mapa conceptual y guion deben estar completos.",
+      "obtenido": "Los documentos fueron diligenciados con nombres, fecha, grupo, pruebas, decisiones tecnicas y plan de mejora.",
+      "error": "Las plantillas originales estaban incompletas o pendientes de diligenciar.",
+      "correccion": "Se completaron los archivos de docs y se agregaron documentos finales en PDF y Word.",
+      "estado": "corregido",
+      "prioridad": "media",
+      "evidencia": "docs/Documento_Final_Semana15.pdf"
+    }
+  ],
+  "checklist": [
+    { "id": 1, "requisito": "El proyecto ejecuta correctamente con npm run start.", "cumple": true, "evidencia": "evidencias/pruebas/proyecto-funcionando.png" },
+    { "id": 2, "requisito": "La base de datos JSON Server responde en http://localhost:3001.", "cumple": true, "evidencia": "evidencias/json-server/api-visitantes.png" },
+    { "id": 3, "requisito": "El formulario valida campos obligatorios y formatos.", "cumple": true, "evidencia": "evidencias/pruebas/formulario-validaciones.png" },
+    { "id": 4, "requisito": "Los datos se guardan, editan y eliminan mediante la API.", "cumple": true, "evidencia": "evidencias/pruebas/proyecto-funcionando.png" },
+    { "id": 5, "requisito": "La bitacora registra pruebas, errores y correcciones.", "cumple": true, "evidencia": "docs/bitacora-validacion.md" },
+    { "id": 6, "requisito": "El README_ENTREGA.md contiene documentacion tecnica completa.", "cumple": true, "evidencia": "README_ENTREGA.md" },
+    { "id": 7, "requisito": "La consola del navegador no muestra errores criticos.", "cumple": true, "evidencia": "evidencias/consola/consola-sin-errores.png" },
+    { "id": 8, "requisito": "El diseno se adapta a vista movil.", "cumple": true, "evidencia": "evidencias/responsive/vista-movil.png" },
+    { "id": 9, "requisito": "El guion de exposicion esta preparado.", "cumple": true, "evidencia": "docs/guion-exposicion.md" },
+    { "id": 10, "requisito": "Las evidencias estan organizadas.", "cumple": true, "evidencia": "evidencias/README.md" }
+  ],
+  "exposicion": [
+    {
+      "id": 1,
+      "nombreProyecto": "Feria Rural Digital - Entrega incremental documentada",
+      "objetivo": "Presentar una version funcional, validada y documentada del proyecto web, demostrando registro de visitantes, bitacora tecnica, checklist, dashboard y evidencias.",
+      "tecnologias": "HTML, CSS, JavaScript modular, Vite, Bootstrap, Bootstrap Icons, SweetAlert2, Chart.js y JSON Server.",
+      "funcionalidades": "Registro, busqueda, filtro, edicion, eliminacion, exportacion JSON/CSV, bitacora de pruebas, checklist, dashboard y guion de exposicion.",
+      "pruebas": "Se probaron formulario vacio, correo invalido, telefono invalido, duplicados, JSON Server, consola, responsive, exportacion y checklist.",
+      "correcciones": "Se reforzaron validaciones, se agrego control de duplicados, edicion, eliminacion, exportacion, mejor interfaz y documentacion completa.",
+      "aprendizaje": "Aprendimos que una entrega profesional no termina con codigo funcional; tambien requiere pruebas, evidencias, documentacion y capacidad de explicar decisiones tecnicas."
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Proyecto Semana 15: entrega incremental con documentacion tecnica, validacion, correccion, evidencias y exposicion." />
+    <title>Semana 15 | Proyecto documentado, validado y listo para exponer</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top app-navbar" aria-label="Navegacion principal">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#inicio">
+          <i class="bi bi-journal-check me-2" aria-hidden="true"></i>Semana 15
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContenido" aria-controls="navbarContenido" aria-expanded="false" aria-label="Abrir menu de navegacion">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarContenido">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#registro">Registro</a></li>
+            <li class="nav-item"><a class="nav-link" href="#bitacora">Bitacora</a></li>
+            <li class="nav-item"><a class="nav-link" href="#checklist">Checklist</a></li>
+            <li class="nav-item"><a class="nav-link" href="#dashboard">Dashboard</a></li>
+            <li class="nav-item"><a class="nav-link" href="#exposicion">Exposicion</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header id="inicio" class="hero-section">
+      <div class="container py-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="badge rounded-pill hero-badge mb-3">Entrega incremental documentada</span>
+            <h1 class="display-4 fw-black">Feria Rural Digital validada, documentada y lista para exposicion</h1>
+            <p class="lead mt-3">Proyecto web con JSON Server, bitacora tecnica, checklist de requisitos, evidencias, dashboard y guion de presentacion para demostrar un proceso real de validacion y mejora.</p>
+            <div class="hero-meta mt-4" aria-label="Datos de entrega">
+              <span><i class="bi bi-person-check" aria-hidden="true"></i> Juan Esteban Rendon Arroyave</span>
+              <span><i class="bi bi-person-check" aria-hidden="true"></i> Jeronimo Roman</span>
+              <span><i class="bi bi-calendar3" aria-hidden="true"></i> 28/05/2026</span>
+              <span><i class="bi bi-people" aria-hidden="true"></i> Grupo Mañana</span>
+            </div>
+            <div class="d-flex flex-wrap gap-2 mt-4">
+              <a class="btn btn-light btn-lg" href="#registro"><i class="bi bi-pencil-square me-2" aria-hidden="true"></i>Probar formulario</a>
+              <a class="btn btn-outline-light btn-lg" href="#bitacora"><i class="bi bi-clipboard-data me-2" aria-hidden="true"></i>Ver bitacora</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <figure class="hero-visual shadow-lg">
+              <img src="/src/assets/img/proyecto-documentado.svg" alt="Ilustracion de un proyecto web con validaciones, checklist y dashboard documentado" />
+              <figcaption>Validacion, evidencias y documentacion tecnica integradas en una sola entrega.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido-principal">
+      <section class="section-padding bg-soft" aria-labelledby="resumenTitulo">
+        <div class="container">
+          <div class="section-kicker">Resumen profesional</div>
+          <h2 id="resumenTitulo" class="section-title">Que demuestra este proyecto</h2>
+          <div class="row g-3 mt-2">
+            <div class="col-md-4">
+              <article class="info-card h-100">
+                <i class="bi bi-file-earmark-text fs-1 text-primary" aria-hidden="true"></i>
+                <h3 class="h5 mt-3">Documentacion tecnica</h3>
+                <p>README, bitacora, checklist, decisiones tecnicas, informe final y guion de exposicion correctamente organizados.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="info-card h-100">
+                <i class="bi bi-shield-check fs-1 text-primary" aria-hidden="true"></i>
+                <h3 class="h5 mt-3">Validacion y QA</h3>
+                <p>Pruebas funcionales, validaciones del formulario, control de duplicados, revision de consola y evidencias generadas.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="info-card h-100">
+                <i class="bi bi-megaphone fs-1 text-primary" aria-hidden="true"></i>
+                <h3 class="h5 mt-3">Exposicion clara</h3>
+                <p>Guion preparado para explicar objetivo, tecnologias, estructura, funcionamiento, pruebas, correcciones y mejoras futuras.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="registro" class="section-padding" aria-labelledby="registroTitulo">
+        <div class="container">
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-5">
+              <div class="section-kicker">Modulo funcional</div>
+              <h2 id="registroTitulo" class="section-title">Registro de visitantes</h2>
+              <p class="text-muted">Este modulo permite probar validaciones, guardado en JSON Server, busqueda, filtro, edicion, eliminacion y exportacion de datos.</p>
+              <form id="visitanteForm" class="needs-validation card-form" novalidate>
+                <input id="visitanteId" name="id" type="hidden" />
+                <div class="mb-3">
+                  <label for="nombre" class="form-label">Nombre completo</label>
+                  <input id="nombre" name="nombre" class="form-control" type="text" placeholder="Ejemplo: Laura Martinez" autocomplete="name" required minlength="5" />
+                  <div class="invalid-feedback">Escribe nombre y apellido, sin numeros ni simbolos.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="correo" class="form-label">Correo electronico</label>
+                  <input id="correo" name="correo" class="form-control" type="email" placeholder="correo@ejemplo.com" autocomplete="email" required />
+                  <div class="invalid-feedback">Escribe un correo valido. Ejemplo: nombre@correo.com.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="telefono" class="form-label">Telefono</label>
+                  <input id="telefono" name="telefono" class="form-control" type="tel" placeholder="3001234567" inputmode="numeric" maxlength="10" required />
+                  <div class="invalid-feedback">El telefono debe tener exactamente 10 digitos numericos.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="municipio" class="form-label">Municipio o vereda</label>
+                  <input id="municipio" name="municipio" class="form-control" type="text" placeholder="Ejemplo: Vereda El Jardin" required />
+                  <div class="invalid-feedback">Escribe el municipio o vereda del visitante.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="interes" class="form-label">Interes principal</label>
+                  <select id="interes" name="interes" class="form-select" required>
+                    <option value="">Selecciona una opcion</option>
+                    <option>Productos agricolas</option>
+                    <option>Talleres</option>
+                    <option>Emprendimiento</option>
+                    <option>Comunidad</option>
+                  </select>
+                  <div class="invalid-feedback">Selecciona el interes principal.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="comentario" class="form-label">Comentario</label>
+                  <textarea id="comentario" name="comentario" class="form-control" rows="3" maxlength="180" placeholder="Escribe una observacion breve de minimo 10 caracteres" required></textarea>
+                  <div class="d-flex justify-content-between small text-muted mt-1">
+                    <span>Minimo 10 caracteres.</span>
+                    <span id="contadorComentario">0/180</span>
+                  </div>
+                  <div class="invalid-feedback">El comentario debe tener minimo 10 caracteres.</div>
+                </div>
+                <div class="form-check mb-3">
+                  <input id="consentimiento" name="consentimiento" class="form-check-input" type="checkbox" required />
+                  <label class="form-check-label" for="consentimiento">Confirmo que la informacion fue revisada antes de guardarla.</label>
+                  <div class="invalid-feedback">Debes confirmar la revision de los datos.</div>
+                </div>
+                <div class="d-grid gap-2 d-sm-flex">
+                  <button id="submitVisitante" class="btn btn-primary flex-fill" type="submit"><i class="bi bi-save me-2" aria-hidden="true"></i>Guardar visitante</button>
+                  <button id="limpiarVisitante" class="btn btn-outline-secondary" type="button"><i class="bi bi-eraser me-2" aria-hidden="true"></i>Limpiar</button>
+                </div>
+              </form>
+            </div>
+            <div class="col-lg-7">
+              <div class="data-toolbar mb-3">
+                <div>
+                  <h3 class="h4 mb-1">Visitantes registrados</h3>
+                  <p class="small text-muted mb-0">Los datos se consultan y actualizan desde JSON Server.</p>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <button id="recargarVisitantes" class="btn btn-outline-primary btn-sm" type="button"><i class="bi bi-arrow-clockwise me-1" aria-hidden="true"></i>Recargar</button>
+                  <button id="exportarJson" class="btn btn-outline-success btn-sm" type="button"><i class="bi bi-filetype-json me-1" aria-hidden="true"></i>JSON</button>
+                  <button id="exportarCsv" class="btn btn-outline-success btn-sm" type="button"><i class="bi bi-filetype-csv me-1" aria-hidden="true"></i>CSV</button>
+                </div>
+              </div>
+              <div class="row g-2 mb-3">
+                <div class="col-md-7">
+                  <label class="visually-hidden" for="buscarVisitante">Buscar visitante</label>
+                  <input id="buscarVisitante" class="form-control" type="search" placeholder="Buscar por nombre, correo, telefono o municipio" />
+                </div>
+                <div class="col-md-5">
+                  <label class="visually-hidden" for="filtroInteres">Filtrar por interes</label>
+                  <select id="filtroInteres" class="form-select">
+                    <option value="todos">Todos los intereses</option>
+                    <option>Productos agricolas</option>
+                    <option>Talleres</option>
+                    <option>Emprendimiento</option>
+                    <option>Comunidad</option>
+                  </select>
+                </div>
+              </div>
+              <div class="table-responsive data-card">
+                <table class="table table-hover align-middle mb-0">
+                  <caption class="visually-hidden">Tabla de visitantes registrados</caption>
+                  <thead>
+                    <tr>
+                      <th>Nombre</th>
+                      <th>Contacto</th>
+                      <th>Ubicacion</th>
+                      <th>Interes</th>
+                      <th>Acciones</th>
+                    </tr>
+                  </thead>
+                  <tbody id="visitantesTabla"></tbody>
+                </table>
+              </div>
+              <p class="small text-muted mt-2">Evidencia sugerida: captura de esta tabla y del endpoint <code>/visitantes</code> en JSON Server.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="bitacora" class="section-padding bg-soft" aria-labelledby="bitacoraTitulo">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-lg-5">
+              <div class="section-kicker">Validacion y correccion</div>
+              <h2 id="bitacoraTitulo" class="section-title">Bitacora tecnica</h2>
+              <p class="text-muted">Registra pruebas reales, errores encontrados, correcciones aplicadas y rutas de evidencia.</p>
+              <form id="bitacoraForm" class="card-form" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fechaPrueba" class="form-label">Fecha</label>
+                    <input id="fechaPrueba" name="fecha" class="form-control" type="date" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="tipoPrueba" class="form-label">Tipo de prueba</label>
+                    <select id="tipoPrueba" name="tipo" class="form-select" required>
+                      <option value="">Selecciona</option>
+                      <option>Formulario</option>
+                      <option>Base de datos</option>
+                      <option>Consola</option>
+                      <option>Responsive</option>
+                      <option>Accesibilidad</option>
+                      <option>Documentacion</option>
+                    </select>
+                  </div>
+                  <div class="col-12"><label for="esperado" class="form-label">Resultado esperado</label><textarea id="esperado" name="esperado" class="form-control" rows="2" required></textarea></div>
+                  <div class="col-12"><label for="obtenido" class="form-label">Resultado obtenido</label><textarea id="obtenido" name="obtenido" class="form-control" rows="2" required></textarea></div>
+                  <div class="col-12"><label for="error" class="form-label">Error encontrado</label><textarea id="error" name="error" class="form-control" rows="2" placeholder="Si no hubo error, escribe: Sin error critico" required></textarea></div>
+                  <div class="col-12"><label for="correccion" class="form-label">Correccion aplicada</label><textarea id="correccion" name="correccion" class="form-control" rows="2" required></textarea></div>
+                  <div class="col-md-6"><label for="estado" class="form-label">Estado</label><select id="estado" name="estado" class="form-select" required><option value="pendiente">Pendiente</option><option value="en proceso">En proceso</option><option value="corregido">Corregido</option></select></div>
+                  <div class="col-md-6"><label for="prioridad" class="form-label">Prioridad</label><select id="prioridad" name="prioridad" class="form-select" required><option value="alta">Alta</option><option value="media">Media</option><option value="baja">Baja</option></select></div>
+                  <div class="col-12"><label for="evidencia" class="form-label">Ruta de evidencia</label><input id="evidencia" name="evidencia" class="form-control" type="text" placeholder="evidencias/pruebas/formulario-validacion.png" /></div>
+                </div>
+                <button class="btn btn-success w-100 mt-3" type="submit"><i class="bi bi-plus-circle me-2" aria-hidden="true"></i>Agregar registro a la bitacora</button>
+              </form>
+            </div>
+            <div class="col-lg-7">
+              <div class="data-toolbar mb-3">
+                <h3 class="h4 mb-0">Registros de bitacora</h3>
+                <select id="filtroEstado" class="form-select form-select-sm w-auto" aria-label="Filtrar bitacora por estado">
+                  <option value="todos">Todos</option>
+                  <option value="pendiente">Pendientes</option>
+                  <option value="en proceso">En proceso</option>
+                  <option value="corregido">Corregidos</option>
+                </select>
+              </div>
+              <div id="bitacoraLista" class="bitacora-lista" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="checklist" class="section-padding" aria-labelledby="checklistTitulo">
+        <div class="container">
+          <div class="section-kicker">Revision final</div>
+          <h2 id="checklistTitulo" class="section-title">Checklist de requisitos</h2>
+          <p class="text-muted">Cada requisito debe estar relacionado con una evidencia real de funcionamiento, documentacion o validacion.</p>
+          <div id="checklistLista" class="row g-3"></div>
+        </div>
+      </section>
+
+      <section id="dashboard" class="section-padding bg-soft" aria-labelledby="dashboardTitulo">
+        <div class="container">
+          <div class="section-kicker">Seguimiento</div>
+          <h2 id="dashboardTitulo" class="section-title">Dashboard de avance</h2>
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-4">
+              <div class="metric-card"><span class="metric-label">Visitantes</span><strong id="contadorVisitantes">0</strong></div>
+              <div class="metric-card"><span class="metric-label">Pruebas registradas</span><strong id="contadorPruebas">0</strong></div>
+              <div class="metric-card"><span class="metric-label">Checklist cumplido</span><strong id="contadorChecklist">0%</strong></div>
+            </div>
+            <div class="col-lg-8">
+              <div class="chart-card">
+                <h3 class="h5">Estado de las pruebas</h3>
+                <canvas id="graficoEstados" aria-label="Grafico del estado de las pruebas" role="img"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="exposicion" class="section-padding" aria-labelledby="exposicionTitulo">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-lg-5">
+              <div class="section-kicker">Presentacion final</div>
+              <h2 id="exposicionTitulo" class="section-title">Preparacion de exposicion</h2>
+              <p class="text-muted">Guion base para explicar el proyecto sin leer todo el codigo: problema, solucion, tecnologias, pruebas, correcciones y aprendizajes.</p>
+              <div class="alert alert-info"><strong>Consejo:</strong> demuestra una validacion, un registro guardado, una evidencia y una mejora aplicada.</div>
+            </div>
+            <div class="col-lg-7">
+              <form id="exposicionForm" class="card-form">
+                <div class="mb-3"><label for="nombreProyecto" class="form-label">Nombre del proyecto</label><input id="nombreProyecto" name="nombreProyecto" class="form-control" type="text" /></div>
+                <div class="mb-3"><label for="objetivoProyecto" class="form-label">Objetivo</label><textarea id="objetivoProyecto" name="objetivo" class="form-control" rows="2"></textarea></div>
+                <div class="mb-3"><label for="tecnologiasProyecto" class="form-label">Tecnologias utilizadas</label><textarea id="tecnologiasProyecto" name="tecnologias" class="form-control" rows="2"></textarea></div>
+                <div class="mb-3"><label for="funcionalidadesProyecto" class="form-label">Funcionalidades</label><textarea id="funcionalidadesProyecto" name="funcionalidades" class="form-control" rows="2"></textarea></div>
+                <div class="mb-3"><label for="pruebasProyecto" class="form-label">Pruebas realizadas</label><textarea id="pruebasProyecto" name="pruebas" class="form-control" rows="2"></textarea></div>
+                <div class="mb-3"><label for="correccionesProyecto" class="form-label">Correcciones aplicadas</label><textarea id="correccionesProyecto" name="correcciones" class="form-control" rows="2"></textarea></div>
+                <div class="mb-3"><label for="aprendizajeProyecto" class="form-label">Aprendizaje final</label><textarea id="aprendizajeProyecto" name="aprendizaje" class="form-control" rows="2"></textarea></div>
+                <button class="btn btn-primary w-100" type="submit"><i class="bi bi-save2 me-2" aria-hidden="true"></i>Guardar guion en JSON Server</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer py-4">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="mb-0">Semana 15 - Documentacion tecnica, validacion, correccion y exposicion.</p>
+        <a class="footer-link" href="#inicio">Volver arriba</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>
